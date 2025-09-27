@@ -1,0 +1,11 @@
+com\dungeon\model\Enemy.class
+com\dungeon\model\Item$ItemType.class
+com\dungeon\util\Text.class
+com\dungeon\App.class
+com\dungeon\model\Room.class
+com\dungeon\model\Player.class
+com\dungeon\engine\CommandRouter$SavedGame.class
+com\dungeon\model\Item.class
+com\dungeon\engine\CommandRouter$1.class
+com\dungeon\world\World.class
+com\dungeon\engine\CommandRouter.class
